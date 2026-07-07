@@ -1,3 +1,3 @@
 # first-demo
 This is my first Git Repository.
-Author - Gaurav Kumar
+Author - Gaurav Kumar (aktu)
